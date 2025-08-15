@@ -1,0 +1,13 @@
+python-dotenv
+langchain
+langchain-community
+opencv-python
+pytesseract
+numpy
+pillow
+requests
+langchain-groq
+rich
+fastapi
+uvicorn
+python-multipart

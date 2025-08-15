@@ -1,0 +1,43 @@
+<!-- static/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>ImageGPT</title>
+        <link rel="stylesheet" href="/templates/styles.css" />
+    </head>
+    <body>
+        <div id="app">
+            <header class="topbar">
+                <h1>ImageGPT</h1>
+            </header>
+
+            <main class="chat-container">
+                <div id="messages" class="messages"></div>
+
+                <form id="composer" class="composer">
+                    <div class="left-controls">
+                        <label for="imageInput" class="image-button" title="Attach image"> 📷 </label>
+                        <input id="imageInput" type="file" accept="image/*" style="display: none" />
+                    </div>
+
+                    <textarea
+                        id="promptInput"
+                        class="prompt-input"
+                        placeholder="Type your prompt here... (e.g., 'Summarize this error and suggest a fix')"
+                    ></textarea>
+
+                    <button id="sendBtn" type="submit" class="send-btn">Send</button>
+                </form>
+
+                <div id="previewArea" class="preview-area" style="display: none">
+                    <img id="imgPreview" src="" alt="preview" />
+                    <button id="removeImg" class="remove-img">✖</button>
+                </div>
+            </main>
+        </div>
+
+        <script src="/templates/app.js"></script>
+    </body>
+</html>
